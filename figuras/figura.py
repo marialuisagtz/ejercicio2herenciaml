@@ -5,7 +5,7 @@ class Figura (object):
         
     def leerDatos(self):
         self.nombre= input("Ingresa el nombre de la figura: ")
-        self.color= input("Ingresa el color de ola figura: ")
+        self.color= input("Ingresa el color de la figura: ")
         
     def mostrarDatos(self):
         print("Nombre: ", self.nombre)
